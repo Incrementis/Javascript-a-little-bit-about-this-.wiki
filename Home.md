@@ -69,13 +69,15 @@ function anyFunction()
     console.log("Hello " + this.world);
 }
 
+//Not using keyword "new" is the mistake.
 anyFunction();
 ```
 
 ## Content
-
+After loading "**index.html**" in a browser and activating both "_Function_" buttons, the content should be as seen in the picture below.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/blob/master/wiki_images/Figure1.jpg)
 
+The left section shows the result by using google chromes debugging console area. It contains the information which is called by _**console.log**_. It is highly recommended to understand the keyword _**this**_ to narrow the search for issues in code.
 
-STILL IN WORK!
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
