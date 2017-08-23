@@ -1,3 +1,49 @@
 # Welcome to the Javascript-a-little-bit-about-this- wiki!
 
+Note that this projects code was completely developed with the help of a browser([google chrome](https://www.google.com/chrome/browser/desktop/index.html)) and its [debugging tools](https://developer.chrome.com/devtools)(press F12 in google chrome). That is why, the global object, mentioned in this wiki, will relate to [_**window**_](https://www.w3schools.com/jsref/obj_window.asp).
+
+In Javascript [_**this**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/this) refers to the context in which the keyword is used. For example:
+
+```javascript
+console.log(this);//Outputs the global object
+```
+A context comes with an object and it is important not to confuse the context with [scope](https://www.w3schools.com/js/js_scope.asp). They have both different meanings.
+
+&#x1F4D9;One way to create a new context is to define an object. For example:
+
+```javascript
+var newContext = 
+{
+   attribute: function()
+   {
+       alert(this);      //Outputs [object Object]
+       console.log(this);//Outputs more details of the object/context
+   }
+}
+
+//Call
+newContext.attribute();
+```
+The object _**newContext**_ exists in the context of the global object _**window**_, and offers now itself as a subcontext.
+With that, _**newContext**_ should be able to have access in its own context. For example:
+
+```javascript
+var newContext = 
+{
+   attribute: function()
+   {
+       alert(this);                 //Outputs [object Object]
+       alert(this.anotherAttribute);//Outputs "Hello World"
+   },
+   anotherAttribute: "Hello World"
+}
+
+//Call
+newContext.attribute();
+```
+&#x1F4D9;Another way to create a new context is to use the keyword new. For example:
+
+
+
+
 STILL IN WORK!
