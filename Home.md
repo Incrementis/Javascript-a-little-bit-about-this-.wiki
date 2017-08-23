@@ -7,7 +7,7 @@ In Javascript [_**this**_](https://developer.mozilla.org/en/docs/Web/JavaScript/
 ```javascript
 console.log(this);//Outputs the global object
 ```
-A context comes with an object and it is important not to confuse the context with [scope](https://www.w3schools.com/js/js_scope.asp). They have both different meanings.
+A context comes with an object and it is important not to confuse the context with [scope](https://www.w3schools.com/js/js_scope.asp). They have both different meanings. In a nutshell, scope is function-based while context is object-based.
 
 &#x1F4D9;One way to create a new context is to define an object. For example:
 
@@ -41,9 +41,41 @@ var newContext =
 //Call
 newContext.attribute();
 ```
-&#x1F4D9;Another way to create a new context is to use the keyword new. For example:
+&#x1F4D9;Another way to create a new context is to use the keyword [_**new**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/new). For example:
+
+```javascript
+function anyFunction() 
+{
+    console.log(this);
+}
+
+anyFunction();    //Outputs global object as context
+new anyFunction();//Outputs anyFunction as context
+```
+If _**new**_ is not used while calling _**anyFunction**_, its context will be global.
+
+Regarding keyword _**this**_, [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) could be an option to help the developer to minimize failures by converting mistakes into errors.
+For example:
+```javascript
+function anyFunction() 
+{
+    "use strict";
+    /*
+      Outputs "Hello undefined" if strict mode is not used.
+      With strict mode: 
+      "Uncaught TypeError: Cannot read property 'world' of undefined
+      at anyFunction"
+   */
+    console.log("Hello " + this.world);
+}
+
+anyFunction();
+```
+
+## Content
 
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/blob/master/wiki_images/Figure1.jpg)
 
 
 STILL IN WORK!
