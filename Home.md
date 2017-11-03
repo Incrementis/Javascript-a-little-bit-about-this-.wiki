@@ -1,5 +1,9 @@
 # Welcome to the Javascript-a-little-bit-about-this- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Note that this projects code was completely developed with the help of a browser([google chrome](https://www.google.com/chrome/browser/desktop/index.html)) and its [debugging tools](https://developer.chrome.com/devtools)(press F12 in google chrome). That is why, the global object, mentioned in this wiki, will relate to [_**window**_](https://www.w3schools.com/jsref/obj_window.asp).
 
 In Javascript [_**this**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/this) refers to the context in which the keyword is used. For example:
