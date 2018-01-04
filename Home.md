@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-function-method-constructor-call-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki)
 ***
 
 Note that this projects code was completely developed with the help of a browser([google chrome](https://www.google.com/chrome/browser/desktop/index.html)) and its [debugging tools](https://developer.chrome.com/devtools)(press F12 in google chrome). That is why, the global object, mentioned in this wiki, will relate to [_**window**_](https://www.w3schools.com/jsref/obj_window.asp).
